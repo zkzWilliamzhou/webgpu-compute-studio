@@ -1,5 +1,5 @@
 {
-  "name": "@zkzwilliamzhou/webgpu-compute-studio",
+  "name": "@zkz-william/webgpu-compute-studio",
   "version": "0.1.0",
   "description": "Browser-based WebGPU compute shader development environment with visual editor",
   "keywords": [
