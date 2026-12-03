@@ -1,5 +1,7 @@
 # WebGPU Compute Studio
 
+> **Install note (2026-12-03):** this project is not yet published to npm/PyPI. Install directly from GitHub until the first registry release.
+
 [![npm version](https://img.shields.io/npm/v/webgpu-compute-studio.svg)](https://npmjs.org/package/webgpu-compute-studio)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Build Status](https://img.shields.io/badge/build-passing-brightgreen.svg)](https://github.com/yourname/webgpu-compute-studio/actions)
@@ -9,7 +11,7 @@ Browser-based WebGPU compute shader development environment. From editor to visu
 ## 🚀 Quick Start
 
 ```bash
-npm install webgpu-compute-studio
+npm installNone github:zkzWilliamzhou/webgpu-compute-studio
 npx wgpu-studio init ./my-project
 npx wgpu-studio dev
 ```
